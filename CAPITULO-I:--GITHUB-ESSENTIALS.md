@@ -2,33 +2,33 @@
 
 
 > ### 1. Brief Repository Overview and Usage of the Issue Tracker  
- > * [PDF](https://www.youtube.com/results?search_query=github+%2B+wiki) >   [VIDEO](https://www.youtube.com/results?search_query=github+%2B+wiki)  >  DOC >  REPOSITORY >  MARKETPLACE
+ > * PDF  |  [VIDEO](https://www.youtube.com/results?search_query=github+%2B+wiki)  |  DOC | REPOSITORY | MARKETPLACE
 
 ***
 
 
 > ### 2. Using the Wiki and Managing Code Versioning  
- > * [PDF](https://www.youtube.com/results?search_query=github+%2B+wiki) >   [VIDEO](https://www.youtube.com/results?search_query=github+%2B+wiki)  >  DOC >  REPOSITORY >  MARKETPLACE
+ > * PDF | [VIDEO](https://www.youtube.com/results?search_query=github+%2B+wiki)  |  DOC |  REPOSITORY |  MARKETPLACE
 ***
 
 
 
 > ### 3. Managing Organizations and Teams  
- > * [PDF](https://www.youtube.com/results?search_query=github+%2B+wiki) >   [VIDEO](https://www.youtube.com/results?search_query=github+%2B+wiki)  >  DOC >  REPOSITORY >  MARKETPLACE
+ > * PDF |  [VIDEO](https://www.youtube.com/results?search_query=github+%2B+wiki)  |  DOC  |  REPOSITOR |  MARKETPLACE
 ***
 
 
 
 > ### 4. Collaboration Using the GitHub Workflow  
- > * [PDF](https://www.youtube.com/results?search_query=github+%2B+wiki)  |  [VIDEO](https://www.youtube.com/results?search_query=github+%2B+wiki) |   DOC | REPOSITORY | MARKETPLACE
+ > * PDF |  [VIDEO](https://www.youtube.com/results?search_query=github+%2B+wiki) |   DOC | REPOSITORY | MARKETPLACE
 ***
 
 
 
 > ### 5. GitHub Pages and Web Analyticsr  
- > * [PDF](https://www.youtube.com/results?search_query=github+%2B+wiki) >   [VIDEO](https://www.youtube.com/results?search_query=github+%2B+wiki)  >  DOC >  REPOSITORY >  MARKETPLACE
+ > * PDF | [VIDEO](https://www.youtube.com/results?search_query=github+%2B+wiki)  |  DOC  |  REPOSITORY  |  MARKETPLACE
 ***
 
 > ### 6. Exploring the User and Repository Settings   
- > * [PDF](https://www.youtube.com/results?search_query=github+%2B+wiki) >   [VIDEO](https://www.youtube.com/results?search_query=github+%2B+wiki)  >  DOC >  REPOSITORY >  MARKETPLACE
+ > * PDF  |  [VIDEO](https://www.youtube.com/results?search_query=github+%2B+wiki)  |  DOC  |  REPOSITORY  |  MARKETPLACE
 
